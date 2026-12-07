@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2026.12.07.3] - 2026-12-07
+
+- Add Father-of-Main usage documentation
+
 ## [v2026.12.07.2] - 2026-12-07
 
 - Track .agents/rules in git for AI release rulebook
