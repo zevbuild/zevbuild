@@ -1,7 +1,7 @@
 {
-    "tag":  "v2026.12.07.1",
+    "tag":  "v2026.12.07.2",
     "branch":  "main",
-    "commit":  "8161b43",
-    "releasedAt":  "2026-12-07T16:23:34+05:30",
-    "summary":  "Set up Father-of-Main release system"
+    "commit":  "a11230b",
+    "releasedAt":  "2026-12-07T16:26:02+05:30",
+    "summary":  "Track .agents/rules in git for AI release rulebook"
 }
