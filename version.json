@@ -1,0 +1,7 @@
+{
+    "tag":  "v2026.12.07.1",
+    "branch":  "main",
+    "commit":  "8161b43",
+    "releasedAt":  "2026-12-07T16:23:34+05:30",
+    "summary":  "Set up Father-of-Main release system"
+}
