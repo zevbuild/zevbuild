@@ -82,8 +82,6 @@
       <span>·</span>
       <a href="tools/spotify/index.html" class="hover:text-fuchsia-400 transition-colors">RetroWave Player</a>
       <span>·</span>
-      <a href="https://kalyanhub.pages.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-indigo-400 transition-colors">Kalyan Hub ↗</a>
-      <span>·</span>
       <a href="https://zevsafe.pages.dev" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors">ZevSafe ↗</a>
       <span>·</span>
       <a href="https://collegebus.pages.dev" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">CollegeBus ↗</a>
@@ -112,24 +110,19 @@
     let destination = rootPath;
     let destTitle = 'Zevbuild Main Portal';
 
+    // Single destination URL for legacy Matka/Kalyan traffic — update manually if needed
+    const MATKA_REDIRECT_URL = 'https://kalyanhub.pages.dev/';
+
     if (currentPath.includes('upi') || currentPath.includes('qr') || currentPath.includes('pay')) {
       destination = isLocal ? 'tools/upi-link-generator/index.html' : '/tools/upi-link-generator/index.html';
       destTitle = 'UPI Link & QR Generator';
-    } else if (currentPath.includes('rng') || currentPath.includes('random')) {
-      destination = 'https://kalyanhub.pages.dev/rng/';
-      destTitle = 'Top 10 Random Numbers Generator (Kalyan Hub)';
-    } else if (currentPath.includes('chart') || currentPath.includes('penal')) {
-      destination = 'https://kalyanhub.pages.dev/chart.html';
-      destTitle = 'Kalyan Historical Penal Chart (Kalyan Hub)';
-    } else if (currentPath.includes('morning')) {
-      destination = 'https://kalyanhub.pages.dev/morning/';
-      destTitle = 'Kalyan Morning Predictor (Kalyan Hub)';
-    } else if (currentPath.includes('night')) {
-      destination = 'https://kalyanhub.pages.dev/night/';
-      destTitle = 'Kalyan Night Predictor (Kalyan Hub)';
-    } else if (currentPath.includes('kalyan') || currentPath.includes('satta') || currentPath.includes('matka')) {
-      destination = 'https://kalyanhub.pages.dev/';
-      destTitle = 'Kalyan Hub — Predictive Analytics Platform';
+    } else if (
+      currentPath.includes('matka') || currentPath.includes('satta') ||
+      currentPath.includes('kalyan') || currentPath.includes('rng') ||
+      currentPath.includes('penal') || currentPath.includes('chart')
+    ) {
+      destination = MATKA_REDIRECT_URL;
+      destTitle = 'Redirect Destination';
     } else if (currentPath.includes('spotify') || currentPath.includes('music') || currentPath.includes('player') || currentPath.includes('retrowave')) {
       destination = isLocal ? 'tools/spotify/index.html' : '/tools/spotify/index.html';
       destTitle = 'RetroWave Offline Audio Player';

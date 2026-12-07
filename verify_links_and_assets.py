@@ -307,7 +307,6 @@ class VerificationHarness:
 
         # 2. Embedded Tools Entry Points
         required_tools = [
-            ("Kalyan Matka Analytics", self.root / "tools" / "matka" / "index.html"),
             ("Spotify RetroWave Player", self.root / "tools" / "spotify" / "index.html"),
             ("UPI Link Generator", self.root / "tools" / "upi-link-generator" / "index.html"),
         ]
@@ -505,8 +504,7 @@ class VerificationHarness:
             # Verify index links to tools hub or embedded tools
             has_tools_link = (
                 "tools/" in index_content or
-                "tools/index.html" in index_content or
-                "tools/matka/" in index_content
+                "tools/index.html" in index_content
             )
             if has_tools_link:
                 result.record_pass("Main Hub (index.html) contains active links to tools ecosystem")
@@ -540,7 +538,7 @@ class VerificationHarness:
         # Every page in tools/<tool_name>/ must have breadcrumb/back links to:
         # a) Main Hub: ../../index.html (or /index.html or /)
         # b) Tools Hub: ../index.html (or /tools/index.html or ../)
-        sub_tool_dirs = ["matka", "spotify", "upi-link-generator"]
+        sub_tool_dirs = ["spotify", "upi-link-generator"]
         for t_dir in sub_tool_dirs:
             tool_page = self.root / "tools" / t_dir / "index.html"
             rel_page = f"tools/{t_dir}/index.html"

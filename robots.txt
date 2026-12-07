@@ -27,8 +27,6 @@ Disallow: /.git/
 Disallow: /.agents/
 Disallow: /.gemini/
 Disallow: /scratch/
-Disallow: /functions/
-Disallow: /tools/matka/tests/
 Disallow: /*_raw.html
 Disallow: /audit_results.json
 Disallow: /audit_summary.md

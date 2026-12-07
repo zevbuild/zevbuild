@@ -83,9 +83,9 @@
   <rect x="330" y="460" width="118" height="30" rx="8" fill="rgba(16,185,129,0.10)" stroke="rgba(16,185,129,0.25)" stroke-width="1"/>
   <text x="389" y="480" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#6ee7b7" text-anchor="middle">CollegeBus</text>
 
-  <!-- Kalyan Engine -->
+  <!-- Sant Mistri -->
   <rect x="462" y="460" width="138" height="30" rx="8" fill="rgba(139,92,246,0.08)" stroke="rgba(139,92,246,0.20)" stroke-width="1"/>
-  <text x="531" y="480" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#a78bfa" text-anchor="middle">Kalyan Engine</text>
+  <text x="531" y="480" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#a78bfa" text-anchor="middle">Sant Mistri</text>
 
   <!-- ── Right panel — tech attributes ── -->
   <g transform="translate(720, 180)">
