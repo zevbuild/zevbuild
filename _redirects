@@ -1,18 +1,4 @@
 # ==============================================================================
-# CLOUDFLARE PAGES EDGE REDIRECT CONFIGURATION (SINGLE DESTINATION URL)
+# CLOUDFLARE PAGES EDGE REDIRECT CONFIGURATION
 # ==============================================================================
-# Forwards all legacy Matka / Kalyan routes to the local notice page (/notice/).
-# ==============================================================================
-
-/tools/matka /notice/ 301
-/tools/matka/* /notice/ 301
-/matka /notice/ 301
-/matka/* /notice/ 301
-/kalyan /notice/ 301
-/kalyan/* /notice/ 301
-/kalyan-morning /notice/ 301
-/kalyan-morning/* /notice/ 301
-/kalyan-night /notice/ 301
-/kalyan-night/* /notice/ 301
-/satta-matka-tools /notice/ 301
-/satta-matka-tools/* /notice/ 301
+# No active edge redirects.

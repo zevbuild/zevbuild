@@ -110,19 +110,9 @@
     let destination = rootPath;
     let destTitle = 'Zevbuild Main Portal';
 
-    // Single destination for legacy Matka/Kalyan traffic — local notice page
-    const MATKA_REDIRECT_URL = isLocal ? 'notice/index.html' : '/notice/';
-
     if (currentPath.includes('upi') || currentPath.includes('qr') || currentPath.includes('pay')) {
       destination = isLocal ? 'tools/upi-link-generator/index.html' : '/tools/upi-link-generator/index.html';
       destTitle = 'UPI Link & QR Generator';
-    } else if (
-      currentPath.includes('matka') || currentPath.includes('satta') ||
-      currentPath.includes('kalyan') || currentPath.includes('rng') ||
-      currentPath.includes('penal') || currentPath.includes('chart')
-    ) {
-      destination = MATKA_REDIRECT_URL;
-      destTitle = 'Redirect Destination';
     } else if (currentPath.includes('spotify') || currentPath.includes('music') || currentPath.includes('player') || currentPath.includes('retrowave')) {
       destination = isLocal ? 'tools/spotify/index.html' : '/tools/spotify/index.html';
       destTitle = 'RetroWave Offline Audio Player';
