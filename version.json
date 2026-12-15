@@ -1,7 +1,7 @@
 {
-    "tag":  "v2026.12.15.0",
+    "tag":  "v2026.12.15.1",
     "branch":  "main",
-    "commit":  "56c50fc",
-    "releasedAt":  "2026-12-15T12:31:17+05:30",
-    "summary":  "Redirect legacy Matka/Kalyan traffic to YouTube"
+    "commit":  "5846e49",
+    "releasedAt":  "2026-12-15T12:47:31+05:30",
+    "summary":  "Redirect legacy Matka/Kalyan traffic to local notice page"
 }

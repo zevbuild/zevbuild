@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2026.12.15.1] - 2026-12-15
+
+- Redirect legacy Matka/Kalyan traffic to local notice page
+
 ## [v2026.12.15.0] - 2026-12-15
 
 - Redirect legacy Matka/Kalyan traffic to YouTube
