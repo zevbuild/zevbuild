@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ZevSafe — Zero-Trust Browser Folder Vault (AES-256-GCM) | Zevbuild</title>
+  <meta name="description" content="What is ZevSafe? A zero-trust, 100% offline browser folder vault by Zevbuild that encrypts nested folder hierarchies client-side using AES-256-GCM and PBKDF2-SHA512 (600,000 rounds)." />
+  <meta name="keywords" content="ZevSafe, zero-knowledge vault, browser folder encryption, AES-256-GCM, PBKDF2-SHA512, offline file encryption, Web Crypto API vault, Zevbuild" />
+  <meta name="author" content="Zevbuild Studio" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#8b5cf6" />
+  <link rel="canonical" href="https://zevbuild.pages.dev/products/zevsafe/" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Zevbuild" />
+  <meta property="og:url" content="https://zevbuild.pages.dev/products/zevsafe/" />
+  <meta property="og:title" content="ZevSafe — Zero-Trust Browser Folder Vault (AES-256-GCM)" />
+  <meta property="og:description" content="Encrypt nested folder hierarchies directly in your browser using AES-256-GCM and PBKDF2-SHA512 (600,000 rounds). Zero telemetry, zero server uploads." />
+  <meta property="og:image" content="https://zevbuild.pages.dev/og-image.png" />
+  <meta property="og:image:secure_url" content="https://zevbuild.pages.dev/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ZevSafe by Zevbuild Studio" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@zevbuild" />
+  <meta name="twitter:title" content="ZevSafe — Zero-Trust Browser Folder Vault (AES-256-GCM)" />
+  <meta name="twitter:description" content="100% client-side folder encryption with AES-256-GCM, PBKDF2-SHA512 (600,000 rounds), and zero network transmission." />
+  <meta name="twitter:image" content="https://zevbuild.pages.dev/og-image.png" />
+  <meta name="twitter:image:alt" content="ZevSafe by Zevbuild Studio" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://zevbuild.pages.dev/products/zevsafe/#breadcrumbs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zevbuild.pages.dev/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tools & Apps",
+            "item": "https://zevbuild.pages.dev/tools/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "ZevSafe",
+            "item": "https://zevbuild.pages.dev/products/zevsafe/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://zevbuild.pages.dev/products/zevsafe/#app",
+        "name": "ZevSafe",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "All (Web Browser)",
+        "description": "Zero-trust browser folder vault that encrypts nested folder hierarchies client-side via AES-256-GCM and PBKDF2-SHA512 (600,000 rounds). Files never touch a network.",
+        "url": "https://zevbuild.pages.dev/products/zevsafe/",
+        "installUrl": "https://zevsafe.pages.dev",
+        "codeRepository": "https://github.com/zevbuild/zevsafe",
+        "license": "https://opensource.org/licenses/MIT",
+        "author": {
+          "@type": "Organization",
+          "name": "Zevbuild Studio",
+          "url": "https://zevbuild.pages.dev/"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://zevbuild.pages.dev/products/zevsafe/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is ZevSafe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ZevSafe (v3) is a zero-trust, browser-based cryptographic folder vault developed by Zevbuild Studio. It lets you encrypt and decrypt entire nested folder trees locally on your device using AES-256-GCM and PBKDF2-SHA512."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my files or passwords ever uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. All encryption, key derivation, and file processing happen 100% locally inside your browser using the native Web Crypto API. Zevbuild has zero access to your keys, passphrases, or files."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What cryptographic standards does ZevSafe use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ZevSafe uses AES-256-GCM for authenticated encryption and PBKDF2-SHA512 with 600,000 iterations for key derivation, protecting against brute-force attacks and ciphertext tampering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ZevSafe recover my files if I forget my passphrase?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Because ZevSafe operates on a strict zero-custody architecture, there is no backdoor or password reset. Keep your passphrase backed up safely."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & Tailwind -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #06080d;
+      color: #f8fafc;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .glass-card {
+      background: rgba(14, 20, 34, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-purple-600 selection:text-white min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 border-b border-white/5 bg-[#06080d]/85 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 text-xs sm:text-sm">
+        <a href="../../index.html" class="font-extrabold tracking-tight text-white hover:text-purple-400 transition-colors flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-purple-400"></span>
+          <span>Zevbuild</span>
+        </a>
+        <span class="text-slate-600">/</span>
+        <a href="../../tools/index.html" class="text-slate-400 hover:text-slate-200 transition-colors">Tools</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-purple-400 font-semibold">ZevSafe</span>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://zevsafe.pages.dev" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-purple-600 hover:bg-purple-500 text-white transition-all shadow-md">
+          Launch ZevSafe ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-14">
+
+    <!-- Hero Section -->
+    <section class="glass-card rounded-3xl p-6 sm:p-10 border-purple-500/25 relative overflow-hidden">
+      <div class="absolute -right-24 -top-24 w-72 h-72 bg-purple-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-3xl space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/25 text-purple-300 text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-purple-400 animate-pulse"></span>
+          Zero-Trust Browser Folder Vault · v3 Stable
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+          What is <span class="text-purple-400">ZevSafe</span>?
+        </h1>
+
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <strong>ZevSafe</strong> is a zero-knowledge, 100% offline browser vault built by Zevbuild Studio. It encrypts entire nested folder hierarchies directly on your device using <code>AES-256-GCM</code> and <code>PBKDF2-SHA512</code> (600,000 rounds)—so your private files and passphrases never touch any server or network.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a href="https://zevsafe.pages.dev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-purple-600 hover:bg-purple-500 text-white shadow-lg shadow-purple-600/25 transition-all">
+            <span>Launch ZevSafe App ↗</span>
+          </a>
+          <a href="https://github.com/zevbuild/zevsafe" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">
+            <span>View Source on GitHub ↗</span>
+          </a>
+          <a href="#how-it-works" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-purple-300 hover:text-purple-200 transition-colors">
+            <span>Crypto Specs ↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Core Pillars -->
+    <section aria-labelledby="pillars-heading" class="space-y-6">
+      <div class="space-y-1">
+        <h2 id="pillars-heading" class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Cryptographic Architecture</h2>
+        <p class="text-xs sm:text-sm text-slate-400">Built natively on the browser Web Crypto API with zero external crypto dependencies or cloud storage.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <article class="glass-card rounded-2xl p-6 space-y-2.5 border-purple-500/20">
+          <div class="text-xs font-bold uppercase tracking-wider text-purple-400 mono">01 · Cipher</div>
+          <h3 class="text-lg font-bold text-white">AES-256-GCM Authenticated Encryption</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Encrypts files with 256-bit AES in Galois/Counter Mode, guaranteeing both confidentiality and cryptographic integrity against tampering.
+          </p>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 space-y-2.5 border-cyan-500/20">
+          <div class="text-xs font-bold uppercase tracking-wider text-cyan-400 mono">02 · Key Derivation</div>
+          <h3 class="text-lg font-bold text-white">PBKDF2-SHA512 (600,000 Rounds)</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Hardens your passphrase using 600,000 rounds of PBKDF2-SHA512 with unique random salts, making offline brute-force attacks computationally impractical.
+          </p>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 space-y-2.5 border-emerald-500/20">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mono">03 · Folder Trees</div>
+          <h3 class="text-lg font-bold text-white">Nested Folder Hierarchy Support</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Preserves complete directory structures when locking or unlocking project archives, documents, and personal backups directly in the browser.
+          </p>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 space-y-2.5 border-amber-500/20">
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mono">04 · Zero-Custody</div>
+          <h3 class="text-lg font-bold text-white">100% Offline &amp; Zero-Telemetry</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Runs strictly client-side. No accounts, no tracking cookies, no key escrow, and no file bytes ever leave your device.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- How It Works / Specs -->
+    <section id="how-it-works" aria-labelledby="specs-heading" class="glass-card rounded-3xl p-6 sm:p-8 space-y-4 border-white/10 scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <h2 id="specs-heading" class="text-xl sm:text-2xl font-extrabold text-white">Security &amp; Workflow Summary</h2>
+        <span class="text-[11px] px-2.5 py-1 rounded-full bg-white/5 text-slate-300 mono w-fit">Web Crypto API · Client-Side Only</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs sm:text-sm">
+        <div class="p-4 rounded-xl bg-black/40 border border-white/10 space-y-1">
+          <div class="text-purple-400 font-bold mono">1. Select Folder</div>
+          <p class="text-slate-300">Drop or pick any nested folder directly from your local filesystem.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-black/40 border border-white/10 space-y-1">
+          <div class="text-cyan-400 font-bold mono">2. Derive Key</div>
+          <p class="text-slate-300">Your passphrase derives a 256-bit key locally via 600k PBKDF2-SHA512 iterations.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-black/40 border border-white/10 space-y-1">
+          <div class="text-emerald-400 font-bold mono">3. Save Encrypted</div>
+          <p class="text-slate-300">Export your encrypted vault locally—portable across any modern browser.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section aria-labelledby="faq-heading" class="space-y-5">
+      <h2 id="faq-heading" class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Frequently Asked Questions</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <h3 class="text-sm font-bold text-white">Are my files ever uploaded?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">No. Everything runs offline inside your browser tab via the Web Crypto API. Zevbuild never sees your files or keys.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <h3 class="text-sm font-bold text-white">Why 600,000 PBKDF2-SHA512 rounds?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">High iteration counts follow modern OWASP recommendations to slow down offline brute-force guessing.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <h3 class="text-sm font-bold text-white">Can I audit the code?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Yes—ZevSafe is open source under the MIT License at <a href="https://github.com/zevbuild/zevsafe" target="_blank" rel="noopener noreferrer" class="text-purple-400 hover:underline">github.com/zevbuild/zevsafe</a>.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <h3 class="text-sm font-bold text-white">What if I forget my passphrase?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">There is no recovery backdoor—zero-knowledge means only your exact passphrase can unlock the vault.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-white/5 bg-[#05070a] py-6 text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>Zevbuild Studio · Goa, India · MIT License</div>
+      <div class="flex flex-wrap items-center gap-4 text-slate-400">
+        <a href="../../index.html" class="hover:text-white transition-colors">Home</a>
+        <a href="../../tools/index.html" class="hover:text-white transition-colors">Tools Hub</a>
+        <a href="../../t/privacy/index.html" class="hover:text-white transition-colors">Privacy</a>
+        <a href="../../t/terms/index.html" class="hover:text-white transition-colors">Terms</a>
+        <a href="https://github.com/zevbuild/zevsafe" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

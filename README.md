@@ -13,6 +13,12 @@ Zevbuild is an independent software studio based in Goa, India. This repository 
 | [`index.html`](index.html) | Main Zevbuild website — dark-themed, privacy-first company portal and product showcase |
 | [`tools/index.html`](tools/index.html) | Embedded tools catalog and searchable navigation hub |
 | [`tools/upi-link-generator/`](tools/upi-link-generator/) | Browser-based UPI payment link generator & QR code creator for Indian payments |
+| [`products/zevsafe/`](products/zevsafe/) | ZevSafe zero-trust browser folder vault overview, cryptographic specs, and FAQ page |
+| [`products/collegebus/`](products/collegebus/) | CollegeBus student transit scheduler & South Goa route PWA overview and FAQ page |
+| [`products/upi-link-generator/`](products/upi-link-generator/) | UPI Link & QR Generator overview, deep-link specs, and FAQ page |
+| [`products/zevblock/`](products/zevblock/) | ZevBlock Android Accountability & Anti-Bypass OS product overview, ADB setup, and FAQ page |
+| [`products/santmistri/`](products/santmistri/) | Sant Mistri Carpenter woodworking & SQFT rate estimator overview and FAQ page |
+| [`llms.txt`](llms.txt) | Concise machine-readable site & product index for AI search engines |
 | [`donation/`](donation/) | Studio voluntary UPI contribution page |
 | [`t/privacy/`](t/privacy/) & [`t/terms/`](t/terms/) | Official Privacy Policy (Zero-Telemetry / Zero-Knowledge) and Terms of Service |
 | [`verify_links_and_assets.py`](verify_links_and_assets.py) | Automated 4-tier link, DOM anchor, and static asset verification crawler harness |

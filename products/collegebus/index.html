@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CollegeBus — Real-Time Student Transit Scheduler &amp; Goa Route PWA | Zevbuild</title>
+  <meta name="description" content="What is CollegeBus? A real-time student transit scheduler and multi-hop bus route planner for ACMSR College (Borda) and South Goa routes with instant offline PWA timetable caching." />
+  <meta name="keywords" content="CollegeBus, South Goa bus timetable, ACMSR College Borda bus, Goa student transit PWA, offline bus schedule, multi-hop route planner, Zevbuild" />
+  <meta name="author" content="Zevbuild Studio" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#06b6d4" />
+  <link rel="canonical" href="https://zevbuild.pages.dev/products/collegebus/" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Zevbuild" />
+  <meta property="og:url" content="https://zevbuild.pages.dev/products/collegebus/" />
+  <meta property="og:title" content="CollegeBus — Student Transit Scheduler &amp; South Goa Route PWA" />
+  <meta property="og:description" content="Multi-hop bus route planner and instant offline timetable PWA for ACMSR College (Borda) and South Goa routes." />
+  <meta property="og:image" content="https://zevbuild.pages.dev/og-image.png" />
+  <meta property="og:image:secure_url" content="https://zevbuild.pages.dev/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="CollegeBus by Zevbuild Studio" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@zevbuild" />
+  <meta name="twitter:title" content="CollegeBus — Student Transit Scheduler &amp; South Goa Route PWA" />
+  <meta name="twitter:description" content="Offline-ready student bus timetable and multi-hop route planner for ACMSR College (Borda) and South Goa." />
+  <meta name="twitter:image" content="https://zevbuild.pages.dev/og-image.png" />
+  <meta name="twitter:image:alt" content="CollegeBus by Zevbuild Studio" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://zevbuild.pages.dev/products/collegebus/#breadcrumbs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zevbuild.pages.dev/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tools & Apps",
+            "item": "https://zevbuild.pages.dev/tools/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "CollegeBus",
+            "item": "https://zevbuild.pages.dev/products/collegebus/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://zevbuild.pages.dev/products/collegebus/#app",
+        "name": "CollegeBus",
+        "applicationCategory": "TravelApplication",
+        "operatingSystem": "Web, Android, iOS (PWA)",
+        "description": "Real-time student transit scheduler and multi-hop route planner for ACMSR College (Borda) and South Goa routes with instant offline timetable caching.",
+        "url": "https://zevbuild.pages.dev/products/collegebus/",
+        "installUrl": "https://collegebus.pages.dev",
+        "codeRepository": "https://github.com/zevbuild/collegebus",
+        "license": "https://opensource.org/licenses/MIT",
+        "author": {
+          "@type": "Organization",
+          "name": "Zevbuild Studio",
+          "url": "https://zevbuild.pages.dev/"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://zevbuild.pages.dev/products/collegebus/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is CollegeBus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CollegeBus is a civic transit Progressive Web App (PWA) built by Zevbuild Studio for students commuting to ACMSR College (Borda) and across South Goa routes. It provides fast departure lookups and multi-hop route planning."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CollegeBus work offline without mobile data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Once opened or installed as a PWA, CollegeBus caches timetables locally so you can check bus timings and connections even in low-signal areas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is multi-hop route planning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When no direct bus is available, CollegeBus helps identify transfer points and connecting departures across South Goa hubs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is CollegeBus free and privacy-friendly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CollegeBus is completely free, open-source on GitHub, and requires no login or personal location tracking."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & Tailwind -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #06080d;
+      color: #f8fafc;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .glass-card {
+      background: rgba(14, 20, 34, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-cyan-600 selection:text-white min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 border-b border-white/5 bg-[#06080d]/85 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 text-xs sm:text-sm">
+        <a href="../../index.html" class="font-extrabold tracking-tight text-white hover:text-cyan-400 transition-colors flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span>
+          <span>Zevbuild</span>
+        </a>
+        <span class="text-slate-600">/</span>
+        <a href="../../tools/index.html" class="text-slate-400 hover:text-slate-200 transition-colors">Tools</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-cyan-400 font-semibold">CollegeBus</span>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://collegebus.pages.dev" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-cyan-600 hover:bg-cyan-500 text-white transition-all shadow-md">
+          Launch App ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-14">
+
+    <!-- Hero Section -->
+    <section class="glass-card rounded-3xl p-6 sm:p-10 border-cyan-500/25 relative overflow-hidden">
+      <div class="absolute -right-24 -top-24 w-72 h-72 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-3xl space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          Civic Transit PWA · South Goa &amp; ACMSR College
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+          What is <span class="text-cyan-400">CollegeBus</span>?
+        </h1>
+
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <strong>CollegeBus</strong> is a fast, offline-first student transit scheduler and multi-hop route planner built for ACMSR College (Borda) and South Goa bus routes. Check upcoming departures, plan transfer connections, and install it on your phone as a lightweight Progressive Web App.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a href="https://collegebus.pages.dev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-cyan-600 hover:bg-cyan-500 text-white shadow-lg shadow-cyan-600/25 transition-all">
+            <span>Launch CollegeBus App ↗</span>
+          </a>
+          <a href="https://github.com/zevbuild/collegebus" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">
+            <span>View Source on GitHub ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Core Pillars -->
+    <section aria-labelledby="pillars-heading" class="space-y-6">
+      <div class="space-y-1">
+        <h2 id="pillars-heading" class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Key Capabilities</h2>
+        <p class="text-xs sm:text-sm text-slate-400">Designed for everyday student commutes in Goa with zero clutter and instant offline access.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <article class="glass-card rounded-2xl p-6 space-y-2.5 border-cyan-500/20">
+          <div class="text-xs font-bold uppercase tracking-wider text-cyan-400 mono">01 · Offline PWA</div>
+          <h3 class="text-lg font-bold text-white">Instant Offline Timetable Caching</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Service Worker caching stores bus schedules locally on your phone so routes load instantly even with weak or zero mobile data.
+          </p>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 space-y-2.5 border-emerald-500/20">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mono">02 · Smart Routing</div>
+          <h3 class="text-lg font-bold text-white">Multi-Hop Route Planner</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Find direct buses or smart transfer hops between South Goa stops, Margao hubs, and ACMSR College (Borda).
+          </p>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 space-y-2.5 border-purple-500/20">
+          <div class="text-xs font-bold uppercase tracking-wider text-purple-400 mono">03 · Time-Aware</div>
+          <h3 class="text-lg font-bold text-white">Live Next-Departure Highlights</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Automatically surfaces upcoming buses relative to the current time so you never have to scan static PDF tables.
+          </p>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 space-y-2.5 border-amber-500/20">
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mono">04 · Zero Tracking</div>
+          <h3 class="text-lg font-bold text-white">No Login, No GPS Tracking</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Open and check routes immediately—no account creation, no background GPS collection, and 100% open source.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section aria-labelledby="faq-heading" class="space-y-5">
+      <h2 id="faq-heading" class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Frequently Asked Questions</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <h3 class="text-sm font-bold text-white">Does CollegeBus work offline?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Yes. After the first load or PWA install, timetables are cached locally for instant offline access.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <h3 class="text-sm font-bold text-white">Which routes does it cover?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Focused on ACMSR College (Borda) and connecting South Goa transit routes.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <h3 class="text-sm font-bold text-white">How do I install it on my phone?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Visit <a href="https://collegebus.pages.dev" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">collegebus.pages.dev</a> in Chrome or Safari and tap "Add to Home Screen".</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5 space-y-2">
+          <h3 class="text-sm font-bold text-white">Is the source code open?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Yes—available under the MIT License at <a href="https://github.com/zevbuild/collegebus" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">github.com/zevbuild/collegebus</a>.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-white/5 bg-[#05070a] py-6 text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>Zevbuild Studio · Goa, India · MIT License</div>
+      <div class="flex flex-wrap items-center gap-4 text-slate-400">
+        <a href="../../index.html" class="hover:text-white transition-colors">Home</a>
+        <a href="../../tools/index.html" class="hover:text-white transition-colors">Tools Hub</a>
+        <a href="../../t/privacy/index.html" class="hover:text-white transition-colors">Privacy</a>
+        <a href="../../t/terms/index.html" class="hover:text-white transition-colors">Terms</a>
+        <a href="https://github.com/zevbuild/collegebus" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

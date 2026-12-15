@@ -112,16 +112,16 @@
       destination = isLocal ? 'tools/upi-link-generator/index.html' : '/tools/upi-link-generator/index.html';
       destTitle = 'UPI Link & QR Generator';
     } else if (currentPath.includes('zevsafe')) {
-      destination = 'https://zevsafe.pages.dev';
+      destination = isLocal ? 'products/zevsafe/index.html' : '/products/zevsafe/';
       destTitle = 'ZevSafe — Zero-Knowledge Vault';
     } else if (currentPath.includes('zevblock') || currentPath.includes('block')) {
-      destination = 'https://github.com/zevbuild/zevblock';
+      destination = isLocal ? 'products/zevblock/index.html' : '/products/zevblock/';
       destTitle = 'ZevBlock — Android Accountability & Anti-Bypass OS';
     } else if (currentPath.includes('collegebus') || currentPath.includes('bus')) {
-      destination = 'https://collegebus.pages.dev';
+      destination = isLocal ? 'products/collegebus/index.html' : '/products/collegebus/';
       destTitle = 'CollegeBus — Student Transit Tracker';
     } else if (currentPath.includes('carpenter') || currentPath.includes('santmistri') || currentPath.includes('mistri') || currentPath.includes('wood')) {
-      destination = 'https://santmistricarpenter.pages.dev';
+      destination = isLocal ? 'products/santmistri/index.html' : '/products/santmistri/';
       destTitle = 'Sant Mistri Carpenter & Contractor (Web)';
     } else if (currentPath.includes('privacy')) {
       destination = isLocal ? 't/privacy/index.html' : '/t/privacy/';

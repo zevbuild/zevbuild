@@ -41,7 +41,67 @@
     </image:image>
   </url>
 
-  <!-- 4. Studio Donation Portal -->
+  <!-- 4. ZevSafe Product Details & SEO Page -->
+  <url>
+    <loc>https://zevbuild.pages.dev/products/zevsafe/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://zevbuild.pages.dev/og-image.png</image:loc>
+      <image:title>ZevSafe — Zero-Trust Browser Folder Vault (AES-256-GCM)</image:title>
+    </image:image>
+  </url>
+
+  <!-- 5. CollegeBus Product Details & SEO Page -->
+  <url>
+    <loc>https://zevbuild.pages.dev/products/collegebus/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://zevbuild.pages.dev/og-image.png</image:loc>
+      <image:title>CollegeBus — Real-Time Student Transit Scheduler &amp; Goa Route PWA</image:title>
+    </image:image>
+  </url>
+
+  <!-- 6. UPI Link & QR Generator Details & SEO Page -->
+  <url>
+    <loc>https://zevbuild.pages.dev/products/upi-link-generator/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://zevbuild.pages.dev/og-image.png</image:loc>
+      <image:title>UPI Link &amp; QR Generator — Instant One-Tap Payment Links</image:title>
+    </image:image>
+  </url>
+
+  <!-- 7. ZevBlock Product Details & SEO Page -->
+  <url>
+    <loc>https://zevbuild.pages.dev/products/zevblock/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://zevbuild.pages.dev/og-image.png</image:loc>
+      <image:title>ZevBlock — Hardened Android Accountability &amp; Anti-Bypass OS</image:title>
+    </image:image>
+  </url>
+
+  <!-- 8. Sant Mistri Carpenter Details & SEO Page -->
+  <url>
+    <loc>https://zevbuild.pages.dev/products/santmistri/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://zevbuild.pages.dev/og-image.png</image:loc>
+      <image:title>Sant Mistri Carpenter — Woodworking &amp; SQFT Rate Estimator</image:title>
+    </image:image>
+  </url>
+
+  <!-- 9. Studio Donation Portal -->
   <url>
     <loc>https://zevbuild.pages.dev/donation/</loc>
     <lastmod>2026-11-27</lastmod>

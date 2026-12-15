@@ -1,0 +1,21 @@
+# Zevbuild Studio
+
+> Independent software studio based in Goa, India, building privacy-first client-side web tools, zero-knowledge cryptographic software, and hardened Android utilities.
+
+- Website: https://zevbuild.pages.dev/
+- Tools Hub: https://zevbuild.pages.dev/tools/
+- GitHub: https://github.com/zevbuild
+- Contact: zevbuildstudio@gmail.com
+
+## Product & Utility Pages
+
+- [ZevSafe](https://zevbuild.pages.dev/products/zevsafe/): Zero-trust browser folder vault encrypting nested folder hierarchies client-side via AES-256-GCM and PBKDF2-SHA512 (600,000 rounds). Live app: https://zevsafe.pages.dev
+- [ZevBlock](https://zevbuild.pages.dev/products/zevblock/): Hardened open-source Android accountability & anti-bypass OS with local DNS sinkhole, SafeSearch VIP enforcement, Device Owner anti-uninstall lock, and offline RFC 6238 TOTP seal. Source: https://github.com/zevbuild/zevblock
+- [CollegeBus](https://zevbuild.pages.dev/products/collegebus/): Real-time student transit scheduler and multi-hop route planner PWA for ACMSR College (Borda) and South Goa routes with offline timetable caching. Live app: https://collegebus.pages.dev
+- [UPI Link & QR Generator](https://zevbuild.pages.dev/products/upi-link-generator/): Client-side Indian UPI payment link (`upi://pay`) and high-resolution QR code generator with zero server storage. Live tool: https://zevbuild.pages.dev/tools/upi-link-generator/
+- [Sant Mistri Carpenter](https://zevbuild.pages.dev/products/santmistri/): Custom woodworking & interior contracting web platform with interactive SQFT rate estimators and Goa service hubs. Live site: https://santmistricarpenter.pages.dev
+
+## Legal & Policies
+
+- [Privacy Policy](https://zevbuild.pages.dev/t/privacy/): Zero-telemetry and zero-knowledge privacy guarantees.
+- [Terms of Service](https://zevbuild.pages.dev/t/terms/): Open-source software and zero-custody legal terms.
