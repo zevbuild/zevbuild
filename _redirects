@@ -1,19 +1,18 @@
 # ==============================================================================
 # CLOUDFLARE PAGES EDGE REDIRECT CONFIGURATION (SINGLE DESTINATION URL)
 # ==============================================================================
-# Forwards all legacy Matka / Kalyan routes to ONE single destination URL.
-# Edit the target URL (https://www.youtube.com/) below whenever needed.
+# Forwards all legacy Matka / Kalyan routes to the local notice page (/notice/).
 # ==============================================================================
 
-/tools/matka https://www.youtube.com/ 301
-/tools/matka/* https://www.youtube.com/ 301
-/matka https://www.youtube.com/ 301
-/matka/* https://www.youtube.com/ 301
-/kalyan https://www.youtube.com/ 301
-/kalyan/* https://www.youtube.com/ 301
-/kalyan-morning https://www.youtube.com/ 301
-/kalyan-morning/* https://www.youtube.com/ 301
-/kalyan-night https://www.youtube.com/ 301
-/kalyan-night/* https://www.youtube.com/ 301
-/satta-matka-tools https://www.youtube.com/ 301
-/satta-matka-tools/* https://www.youtube.com/ 301
+/tools/matka /notice/ 301
+/tools/matka/* /notice/ 301
+/matka /notice/ 301
+/matka/* /notice/ 301
+/kalyan /notice/ 301
+/kalyan/* /notice/ 301
+/kalyan-morning /notice/ 301
+/kalyan-morning/* /notice/ 301
+/kalyan-night /notice/ 301
+/kalyan-night/* /notice/ 301
+/satta-matka-tools /notice/ 301
+/satta-matka-tools/* /notice/ 301

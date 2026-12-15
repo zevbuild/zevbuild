@@ -110,8 +110,8 @@
     let destination = rootPath;
     let destTitle = 'Zevbuild Main Portal';
 
-    // Single destination URL for legacy Matka/Kalyan traffic — update manually if needed
-    const MATKA_REDIRECT_URL = 'https://www.youtube.com/';
+    // Single destination for legacy Matka/Kalyan traffic — local notice page
+    const MATKA_REDIRECT_URL = isLocal ? 'notice/index.html' : '/notice/';
 
     if (currentPath.includes('upi') || currentPath.includes('qr') || currentPath.includes('pay')) {
       destination = isLocal ? 'tools/upi-link-generator/index.html' : '/tools/upi-link-generator/index.html';
