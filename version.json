@@ -1,7 +1,7 @@
 {
-    "tag":  "v2026.12.15.2",
+    "tag":  "v2026.12.15.3",
     "branch":  "main",
-    "commit":  "6ac4d71",
-    "releasedAt":  "2026-12-15T12:50:27+05:30",
-    "summary":  "Remove notice page and legacy Matka/Kalyan redirects"
+    "commit":  "548236b",
+    "releasedAt":  "2026-12-15T12:56:02+05:30",
+    "summary":  "Remove RetroWave / Spotify Player"
 }

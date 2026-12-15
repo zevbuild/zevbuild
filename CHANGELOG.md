@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2026.12.15.3] - 2026-12-15
+
+- Remove RetroWave / Spotify Player
+
 ## [v2026.12.15.2] - 2026-12-15
 
 - Remove notice page and legacy Matka/Kalyan redirects
