@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2026.12.15.4] - 2026-12-15
+
+- Organize UI counters, remove dead media filters, and clean scratch
+
 ## [v2026.12.15.3] - 2026-12-15
 
 - Remove RetroWave / Spotify Player
