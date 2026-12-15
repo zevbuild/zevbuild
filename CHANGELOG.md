@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2026.12.15.2] - 2026-12-15
+
+- Remove notice page and legacy Matka/Kalyan redirects
+
 ## [v2026.12.15.1] - 2026-12-15
 
 - Redirect legacy Matka/Kalyan traffic to local notice page

@@ -1,7 +1,7 @@
 {
-    "tag":  "v2026.12.15.1",
+    "tag":  "v2026.12.15.2",
     "branch":  "main",
-    "commit":  "5846e49",
-    "releasedAt":  "2026-12-15T12:47:31+05:30",
-    "summary":  "Redirect legacy Matka/Kalyan traffic to local notice page"
+    "commit":  "6ac4d71",
+    "releasedAt":  "2026-12-15T12:50:27+05:30",
+    "summary":  "Remove notice page and legacy Matka/Kalyan redirects"
 }
