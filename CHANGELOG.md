@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2026.12.15.0] - 2026-12-15
+
+- Redirect legacy Matka/Kalyan traffic to YouTube
+
 ## [v2026.12.07.3] - 2026-12-07
 
 - Add Father-of-Main usage documentation
