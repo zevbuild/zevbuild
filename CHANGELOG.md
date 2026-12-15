@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2026.12.15.5] - 2026-12-15
+
+- Add product details pages for all 5 Zevbuild products, Tools Hub cards, and llms.txt
+
 ## [v2026.12.15.4] - 2026-12-15
 
 - Organize UI counters, remove dead media filters, and clean scratch

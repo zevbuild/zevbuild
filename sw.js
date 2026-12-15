@@ -1,6 +1,6 @@
 // Zevbuild Studio Service Worker (PWA)
-const VERSION = 'v2026.12.15.4';
-const CACHE_VERSION = 'zevbuild-v2026.12.15.4';
+const VERSION = 'v2026.12.15.5';
+const CACHE_VERSION = 'zevbuild-v2026.12.15.5';
 const CACHE_NAME = CACHE_VERSION;
 const STATIC_ASSETS = [
   './',

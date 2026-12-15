@@ -1,7 +1,7 @@
 {
-    "tag":  "v2026.12.15.4",
+    "tag":  "v2026.12.15.5",
     "branch":  "main",
-    "commit":  "7442769",
-    "releasedAt":  "2026-12-15T13:01:35+05:30",
-    "summary":  "Organize UI counters, remove dead media filters, and clean scratch"
+    "commit":  "897ed9d",
+    "releasedAt":  "2026-12-15T13:16:26+05:30",
+    "summary":  "Add product details pages for all 5 Zevbuild products, Tools Hub cards, and llms.txt"
 }
