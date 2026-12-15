@@ -1,19 +1,1 @@
-# ==============================================================================
-# CLOUDFLARE PAGES EDGE REDIRECT CONFIGURATION (SINGLE DESTINATION URL)
-# ==============================================================================
-# Forwards all legacy Matka / Kalyan routes to ONE single destination URL.
-# Edit the target URL (https://kalyanhub.pages.dev/) below whenever needed.
-# ==============================================================================
 
-/tools/matka https://kalyanhub.pages.dev/ 301
-/tools/matka/* https://kalyanhub.pages.dev/ 301
-/matka https://kalyanhub.pages.dev/ 301
-/matka/* https://kalyanhub.pages.dev/ 301
-/kalyan https://kalyanhub.pages.dev/ 301
-/kalyan/* https://kalyanhub.pages.dev/ 301
-/kalyan-morning https://kalyanhub.pages.dev/ 301
-/kalyan-morning/* https://kalyanhub.pages.dev/ 301
-/kalyan-night https://kalyanhub.pages.dev/ 301
-/kalyan-night/* https://kalyanhub.pages.dev/ 301
-/satta-matka-tools https://kalyanhub.pages.dev/ 301
-/satta-matka-tools/* https://kalyanhub.pages.dev/ 301
