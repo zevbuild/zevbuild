@@ -142,15 +142,6 @@
       },
       {
         "@type": "WebApplication",
-        "name": "RetroWave Offline Audio Player",
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "All",
-        "description": "Privacy-first, zero-telemetry offline music visualizer and audio player.",
-        "url": "https://zevbuild.pages.dev/tools/spotify/",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-      },
-      {
-        "@type": "WebApplication",
         "name": "UPI Payment Link & QR Generator",
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "All",
@@ -357,10 +348,6 @@
           <span>UPI Generator ↗</span>
         </a>
 
-        <a href="tools/spotify/index.html" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold bg-fuchsia-500/10 hover:bg-fuchsia-500/20 text-fuchsia-300 border border-fuchsia-500/30 transition-all">
-          <span>RetroWave Player ↗</span>
-        </a>
-
         <a href="#philosophy" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-slate-400 hover:text-slate-200 transition-colors">
           <span>Manifesto →</span>
         </a>
@@ -458,43 +445,6 @@
             <div class="flex items-center gap-2 pt-3 border-t border-white/5">
               <a href="tools/upi-link-generator/index.html" class="flex-1 text-center py-2 px-3 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md transition-all">
                 Open UPI Generator ↗
-              </a>
-            </div>
-          </div>
-
-          <!-- TOOL 3: SPOTIFY RETROWAVE PLAYER (NEW ADDITION) -->
-          <div class="portal-tool-card glass-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between border-fuchsia-500/30 relative group" data-portal-cat="media">
-            <div>
-              <div class="flex items-start justify-between mb-4">
-                <div class="w-10 h-10 rounded-xl bg-fuchsia-500/10 border border-fuchsia-500/20 flex items-center justify-center text-fuchsia-400">
-                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
-                </div>
-                <div class="flex items-center gap-1.5">
-                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-fuchsia-500/10 text-fuchsia-400 border border-fuchsia-500/20">
-                    Offline Player
-                  </span>
-                  <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-fuchsia-500/10 text-fuchsia-300 mono">
-                    Canvas FX
-                  </span>
-                </div>
-              </div>
-
-              <h4 class="text-xl font-bold text-white mb-2">Spotify RetroWave Player</h4>
-
-              <p class="text-xs text-slate-300 mb-4 leading-relaxed">
-                Offline RetroWave HTML5 audio player with animated synthwave Canvas visualizer, drag-and-drop playlist support, and Spotify batch download console extractor.
-              </p>
-
-              <div class="flex flex-wrap gap-1.5 mb-4">
-                <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-slate-300 mono">Audio Visualizer</span>
-                <span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-slate-300 mono">Drag &amp; Drop MP3</span>
-                <span class="text-[10px] px-2 py-0.5 rounded bg-fuchsia-500/10 text-fuchsia-400">100% Offline</span>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-2 pt-3 border-t border-white/5">
-              <a href="tools/spotify/index.html" class="flex-1 text-center py-2 px-3 rounded-xl text-xs font-bold bg-fuchsia-600 hover:bg-fuchsia-500 text-white shadow-md transition-all">
-                Open RetroWave Player ↗
               </a>
             </div>
           </div>
@@ -778,12 +728,6 @@
                 <td class="py-2.5 text-emerald-400">Anti-Bypass Accountability</td>
               </tr>
               <tr>
-                <td class="py-2.5 font-bold text-white">RetroWave Player</td>
-                <td class="py-2.5 mono text-fuchsia-400">Web Audio API + Canvas FX</td>
-                <td class="py-2.5 text-slate-400 hidden md:table-cell">Offline HTML5 workstation · MP3/WAV/OGG</td>
-                <td class="py-2.5 text-emerald-400">100% Air-Gapped Audio</td>
-              </tr>
-              <tr>
                 <td class="py-2.5 font-bold text-white">UPI Generator</td>
                 <td class="py-2.5 mono text-emerald-400">Deep-link URI + QR Matrix</td>
                 <td class="py-2.5 text-slate-400 hidden md:table-cell">Offline string encoder · zero storage</td>
@@ -894,7 +838,6 @@
             <p class="text-emerald-400">✔ [ZevBlock]      Android OS · DNS Sinkhole &amp; TOTP</p>
             <p class="text-cyan-400">✔ [CollegeBus]    Civic PWA · Transit Scheduler</p>
             <p class="text-emerald-400">✔ [UPI Gen]       Instant QR &amp; Link Generator</p>
-            <p class="text-fuchsia-400">✔ [RetroWave]     Offline Player &amp; Audio Visualizer</p>
             <p class="text-amber-400">✔ [Sant Mistri]   Web Platform · santmistricarpenter.pages.dev</p>
             <p class="text-slate-500 pt-1">──────────────────────────────────────</p>
             <p class="text-slate-400">$ echo "Privacy by design. Sovereignty by default."</p>
@@ -955,7 +898,6 @@
 
         <div class="flex flex-wrap items-center gap-3 text-slate-400">
           <a href="tools/upi-link-generator/index.html" class="hover:text-emerald-400 transition-colors">UPI Generator</a>
-          <a href="tools/spotify/index.html" class="hover:text-fuchsia-400 transition-colors">RetroWave Player</a>
           <a href="https://github.com/zevbuild/zevblock" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">ZevBlock</a>
           <a href="https://zevsafe.pages.dev" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors">ZevSafe</a>
           <a href="https://collegebus.pages.dev" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">CollegeBus</a>
@@ -1136,7 +1078,6 @@
 
     const CMD_ITEMS = [
       { title: 'UPI Link & QR Generator', category: 'Tool', desc: 'Instant UPI deep links and QR codes for India', url: 'tools/upi-link-generator/index.html' },
-      { title: 'RetroWave Offline Audio Player', category: 'Tool', desc: 'Offline audio player with canvas synthwave visualizer', url: 'tools/spotify/index.html' },
       { title: 'Browse All Tools Hub', category: 'Hub', desc: 'Central studio directory with category filters', url: 'tools/index.html' },
       { title: 'ZevBlock Android Protection OS', category: 'External App', desc: 'Anti-bypass accountability OS, device owner lockdown & DNS sinkhole', url: 'https://github.com/zevbuild/zevblock' },
       { title: 'ZevSafe Vault', category: 'External App', desc: 'Zero-knowledge browser folder vault (AES-256-GCM)', url: 'https://zevsafe.pages.dev' },

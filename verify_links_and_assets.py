@@ -307,7 +307,6 @@ class VerificationHarness:
 
         # 2. Embedded Tools Entry Points
         required_tools = [
-            ("Spotify RetroWave Player", self.root / "tools" / "spotify" / "index.html"),
             ("UPI Link Generator", self.root / "tools" / "upi-link-generator" / "index.html"),
         ]
 
@@ -538,7 +537,7 @@ class VerificationHarness:
         # Every page in tools/<tool_name>/ must have breadcrumb/back links to:
         # a) Main Hub: ../../index.html (or /index.html or /)
         # b) Tools Hub: ../index.html (or /tools/index.html or ../)
-        sub_tool_dirs = ["spotify", "upi-link-generator"]
+        sub_tool_dirs = ["upi-link-generator"]
         for t_dir in sub_tool_dirs:
             tool_page = self.root / "tools" / t_dir / "index.html"
             rel_page = f"tools/{t_dir}/index.html"

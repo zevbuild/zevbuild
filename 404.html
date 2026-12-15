@@ -80,8 +80,6 @@
       <span>·</span>
       <a href="tools/upi-link-generator/index.html" class="hover:text-emerald-400 transition-colors">UPI Generator</a>
       <span>·</span>
-      <a href="tools/spotify/index.html" class="hover:text-fuchsia-400 transition-colors">RetroWave Player</a>
-      <span>·</span>
       <a href="https://zevsafe.pages.dev" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors">ZevSafe ↗</a>
       <span>·</span>
       <a href="https://collegebus.pages.dev" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">CollegeBus ↗</a>
@@ -113,9 +111,6 @@
     if (currentPath.includes('upi') || currentPath.includes('qr') || currentPath.includes('pay')) {
       destination = isLocal ? 'tools/upi-link-generator/index.html' : '/tools/upi-link-generator/index.html';
       destTitle = 'UPI Link & QR Generator';
-    } else if (currentPath.includes('spotify') || currentPath.includes('music') || currentPath.includes('player') || currentPath.includes('retrowave')) {
-      destination = isLocal ? 'tools/spotify/index.html' : '/tools/spotify/index.html';
-      destTitle = 'RetroWave Offline Audio Player';
     } else if (currentPath.includes('zevsafe')) {
       destination = 'https://zevsafe.pages.dev';
       destTitle = 'ZevSafe — Zero-Knowledge Vault';

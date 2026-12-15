@@ -41,19 +41,7 @@
     </image:image>
   </url>
 
-  <!-- 4. RetroWave Offline Audio Player & Visualizer -->
-  <url>
-    <loc>https://zevbuild.pages.dev/tools/spotify/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://zevbuild.pages.dev/og-image.png</image:loc>
-      <image:title>RetroWave Offline Audio Player | Zevbuild Tools</image:title>
-    </image:image>
-  </url>
-
-  <!-- 5. Studio Donation Portal -->
+  <!-- 4. Studio Donation Portal -->
   <url>
     <loc>https://zevbuild.pages.dev/donation/</loc>
     <lastmod>2026-11-27</lastmod>
